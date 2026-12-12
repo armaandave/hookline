@@ -17,8 +17,9 @@ HEADERS = ["Run", "When (UTC)", "Case", "Subject", "Verdict", "Proposed action"]
 
 
 def md(text):
-    """Escape text from an email or a model, so the page shows it as plain text."""
-    return re.sub(r"([\\`*_\[\]()#|~])", r"\\\1", escape(str(text), quote=False))
+    """Escape text from an email or a model, so the page shows it as plain text and no link is clickable."""
+    text = re.sub(r"(?i)\bhttp", "hxxp", str(text)).replace("www.", "www[.]")
+    return re.sub(r"([\\`*_\[\]()#|~])", r"\\\1", escape(text, quote=False))
 
 
 def show_email(case_id):
