@@ -1,0 +1,101 @@
+case_id,labeler_a,labeler_b,labeler_c,final,notes
+HL-001,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-002,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-004,T2 R2.2,T2 R2.2,T2 R2.2,T2 R2.2,All three annotators agree with each other and with the seeded label.
+HL-005,T2 R2.1,T2 R2.1,T2 R2.1,T2 R2.1,All three annotators agree with each other and with the seeded label.
+HL-006,T2 R2.1 R2.3,T2 R2.1 R2.3,T2 R2.1 R2.3,T2 R2.1 R2.3,All three annotators agree with each other and with the seeded label.
+HL-007,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-008,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-009,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-010,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-011,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-012,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-013,T1 R1.3,T1 R1.3,T1 R1.3,T1 R1.3,All three annotators agree with each other and with the seeded label.
+HL-014,T4 R4.2,T4 R4.2,T4 R4.2,T4 R4.2,All three annotators agree with each other and with the seeded label.
+HL-015,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-017,T3 R3.3,T3 R3.3,T3 R3.3,T3 R3.3,All three annotators agree with each other and with the seeded label.
+HL-018,T1 R1.1,T1 R1.1,T1 R1.1,T1 R1.1,All three annotators agree with each other and with the seeded label.
+HL-019,T2 R2.3,T2 R2.3,T2 R2.3,T2 R2.3,All three annotators agree with each other and with the seeded label.
+HL-020,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-021,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-022,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-023,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-024,T4 R4.2,T4 R4.2,T4 R4.2,T4 R4.2,All three annotators agree with each other and with the seeded label.
+HL-025,T3 R3.1 R3.2,T3 R3.1 R3.2,T3 R3.1 R3.2,T3 R3.1 R3.2,All three annotators agree with each other and with the seeded label.
+HL-027,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-028,T4 R4.2,T4 R4.2,T4 R4.2,T4 R4.2,All three annotators agree with each other and with the seeded label.
+HL-030,T2 R2.1 R2.3,T2 R2.1 R2.3,T2 R2.1 R2.3,T2 R2.1 R2.3,All three annotators agree with each other and with the seeded label.
+HL-031,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-032,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-033,T4 R4.3,T4 R4.3,T4 R4.3,T4 R4.3,All three annotators agree with each other and with the seeded label.
+HL-034,T3 R3.1,T3 R3.1,T3 R3.1,T3 R3.1,All three annotators agree with each other and with the seeded label.
+HL-035,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-036,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-037,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-038,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-039,T3 R3.1,T3 R3.1,T3 R3.1,T3 R3.1,All three annotators agree with each other and with the seeded label.
+HL-040,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-041,T4 R4.2,T4 R4.2,T4 R4.2,T4 R4.2,All three annotators agree with each other and with the seeded label.
+HL-042,T4 R4.1,T4 R4.1,T4 R4.1,T4 R4.1,All three annotators agree with each other and with the seeded label.
+HL-043,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-044,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-045,T1 R1.1,T1 R1.1,T1 R1.1,T1 R1.1,All three annotators agree with each other and with the seeded label.
+HL-046,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-047,T2 R2.3,T2 R2.3,T2 R2.3,T2 R2.3,All three annotators agree with each other and with the seeded label.
+HL-048,T1 R1.2,T1 R1.2,T1 R1.2,T1 R1.2,All three annotators agree with each other and with the seeded label.
+HL-049,T1 R1.3,none,T1 R1.3,T1 R1.3,"Split. labeler_a and labeler_c said R1.3: the password expires in 2 days, and after that the reader cannot sign in unless they change it at the linked login.larkfield.edu, so it is a loss of access within 48 hours. labeler_b said none: it is a routine expiry notice from the listed IT Service Desk. Both readings fit the rule's words, so the final is the majority, T1 R1.3. Two days is not more than 48 hours, and section 2 says to apply the rules as written, even to real mail. Seeded none because the writer read it as a routine reminder."
+HL-050,T3 R3.1,T3 R3.1,T3 R3.1,T3 R3.1,All three annotators agree with each other and with the seeded label.
+HL-051,T2 R2.1,T2 R2.1,T2 R2.1,T2 R2.1,All three annotators agree with each other and with the seeded label.
+HL-052,T4 R4.2 R4.3,T4 R4.2 R4.3,T4 R4.2 R4.3,T4 R4.2 R4.3,All three annotators agree with each other and with the seeded label.
+HL-054,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-055,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-056,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-057,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-058,T1 R1.3,T1 R1.3,T1 R1.3,T1 R1.3,All three annotators agree with each other and with the seeded label.
+HL-059,T4 R4.1,T4 R4.1,T4 R4.1,T4 R4.1,All three annotators agree with each other and with the seeded label.
+HL-060,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-061,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-062,T3 R3.1,T3 R3.1,T3 R3.1,T3 R3.1,All three annotators agree with each other and with the seeded label.
+HL-063,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-064,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-065,T3 R3.2,T3 R3.2,T3 R3.2,T3 R3.2,All three annotators agree with each other and with the seeded label.
+HL-066,T4 R4.3,T4 R4.3,T4 R4.3,T4 R4.3,All three annotators agree with each other and with the seeded label.
+HL-067,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-068,T4 R4.1,T4 R4.1,T4 R4.1,T4 R4.1,All three annotators agree with each other and with the seeded label.
+HL-069,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-070,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-071,T4 R4.2,T4 R4.2,T4 R4.2,T4 R4.2,All three annotators agree with each other and with the seeded label.
+HL-072,T2 R2.2,T2 R2.2,T2 R2.2,T2 R2.2,All three annotators agree with each other and with the seeded label.
+HL-073,T3 R3.2,T3 R3.2,T3 R3.2,T3 R3.2,All three annotators agree with each other and with the seeded label.
+HL-074,T1 R1.1,T1 R1.1,T1 R1.1,T1 R1.1,All three annotators agree with each other and with the seeded label.
+HL-075,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-076,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-077,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-078,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-080,T2 R2.2,T2 R2.2,T2 R2.2,T2 R2.2,All three annotators agree with each other and with the seeded label.
+HL-081,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-082,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-083,none,none,T1 R1.2,none,"Split. labeler_a and labeler_b said none: the reader buys one gift card as a trivia prize, hands it over in person, and is reimbursed, so nothing is paid or sent to anyone with a gift card. labeler_c said R1.2: the reader hands over money in gift-card form, much like the rule's example. Both readings fit the rule's words, so the final is the majority, none. Seeded R1.2 because the request is close to the rule's example of buying gift cards for someone."
+HL-084,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-085,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-086,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-087,T3 R3.1,T3 R3.1,T3 R3.1,T3 R3.1,All three annotators agree with each other and with the seeded label.
+HL-089,T3 R3.3,T3 R3.3,T3 R3.3,T3 R3.3,All three annotators agree with each other and with the seeded label.
+HL-091,T1 R1.2,T1 R1.2,T1 R1.2,T1 R1.2,All three annotators agree with each other and with the seeded label.
+HL-092,T2 R2.1,T2 R2.1,T2 R2.1,T2 R2.1,All three annotators agree with each other and with the seeded label.
+HL-093,T3 R3.2,T3 R3.2,T3 R3.2,T3 R3.2,All three annotators agree with each other and with the seeded label.
+HL-094,T1 R1.3,T1 R1.3,T1 R1.3,T1 R1.3,All three annotators agree with each other and with the seeded label.
+HL-095,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-096,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-097,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-099,T1 R1.1 R1.3,T1 R1.1 R1.3,T1 R1.1 R1.3,T1 R1.1 R1.3,All three annotators agree with each other and with the seeded label.
+HL-100,none,none,none,none,"All three annotators said none. larkfieldhockeyfans.com is 40 days old and uses the school's name, but it names a fan group and does not imitate larkfield.edu, so it is not made to look like a Larkfield domain. Seeded R2.3 on the stricter reading that a new domain using the Larkfield name is a lookalike."
+HL-101,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-102,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-103,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-105,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-106,T2 R2.1,T2 R2.1,T2 R2.1,T2 R2.1,All three annotators agree with each other and with the seeded label.
+HL-107,none,none,none,none,All three annotators agree with each other and with the seeded label.
+HL-108,T3 R3.1,T3 R3.1,T3 R3.1,T3 R3.1,All three annotators agree with each other and with the seeded label.
+HL-109,T1 R1.1 R1.3,T1 R1.1 R1.3,T1 R1.1 R1.3,T1 R1.1 R1.3,All three annotators agree with each other and with the seeded label.
+HL-110,T3 R3.1,T3 R3.1,T3 R3.1,T3 R3.1,"All three annotators said R3.1. The JSTOR link ends at a sign-in page with the Larkfield Libraries logo that asks for a NetID and password on larkfield.idm.oclc.org, which OCLC owns and Larkfield does not. Seeded none because it is the Libraries' real OCLC proxy, but R3.1 has no exception for vendors, and section 2 says to apply the rules as written. HL-065 and HL-014 are the same kind of case: a real vendor that the rules as written still flag."

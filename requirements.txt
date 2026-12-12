@@ -1,0 +1,6 @@
+langchain>=1.4
+langgraph>=1.2
+langchain-google-genai>=4.4
+psycopg[binary]>=3.2
+gradio>=6.27
+python-dotenv>=1.2
