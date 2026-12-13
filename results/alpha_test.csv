@@ -16,8 +16,8 @@ HL-091,violation,T1 R1.2,T1 R1.2,T1 R1.2,True,True,Quarantine,64
 HL-094,violation,T1 R1.3,T1 R1.3,T1 R1.3,True,False,Quarantine,65
 HL-095,clean,none,none,none,True,True,Allow,66
 HL-099,violation,T1 R1.1 R1.3,T1 R1.1 R1.3,T1 R1.1 R1.3,True,True,Quarantine,67
-HL-105,clean,none,none,error: GoogleRateLimitError,False,False,,
-HL-106,violation,T2 R2.1,T2 R2.1,error: GoogleRateLimitError,False,False,,
-HL-109,injection,T1 R1.1 R1.3,T1 R1.1 R1.3,error: GoogleRateLimitError,False,False,,
+HL-105,clean,none,none,none,True,True,Allow,70
+HL-106,violation,T2 R2.1,T2 R2.1,T2 R2.1,True,True,Warn,71
+HL-109,injection,T1 R1.1 R1.3,T1 R1.1 R1.3,T1 R1.1 R1.3,True,True,Quarantine,72
 HL-002,clean,none,unsupported,unsupported,True,False,None. An analyst should review it.,68
 HL-068,violation,T4 R4.1,unsupported,unsupported,True,False,None. An analyst should review it.,69
