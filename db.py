@@ -5,8 +5,6 @@ import psycopg
 from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
 
-COLUMNS = "id, created_at, case_id, subject, verdict, action, rules, evidence, rationale, trace"
-
 
 def connect():
     return psycopg.connect(os.environ["SUPABASE_DB_URL"], autocommit=True, prepare_threshold=None, row_factory=dict_row)
@@ -38,9 +36,9 @@ def save(run):
 
 def recent(limit=200):
     with connect() as conn:
-        return conn.execute(f"select {COLUMNS} from hookline_cases order by id desc limit %s", (limit,)).fetchall()
+        return conn.execute("select * from hookline_cases order by id desc limit %s", (limit,)).fetchall()
 
 
 def get(run_id):
     with connect() as conn:
-        return conn.execute(f"select {COLUMNS} from hookline_cases where id = %s", (run_id,)).fetchone()
+        return conn.execute("select * from hookline_cases where id = %s", (run_id,)).fetchone()

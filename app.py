@@ -56,7 +56,7 @@ def run_case(case_id):
     except Exception as err:
         raise gr.Error(f"Hookline stopped: {type(err).__name__}: {str(err)[:300]}")
     run["id"] = db.save(run)
-    return show_run(run), past()
+    return show_run(run)
 
 
 def open_run(evt: gr.SelectData):
@@ -80,10 +80,9 @@ with gr.Blocks(title="Hookline") as demo:
         table = gr.Dataframe(headers=HEADERS, interactive=False, wrap=True)
         opened = gr.Markdown()
     pick.change(show_email, pick, email)
-    run.click(run_case, pick, [result, table])
+    run.click(run_case, pick, result)
     table.select(open_run, None, opened)
     past_tab.select(past, None, table)
-    demo.load(past, None, table)
 
 if __name__ == "__main__":
     demo.launch(server_name="0.0.0.0", server_port=int(os.getenv("PORT", 7860)))
