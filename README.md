@@ -3,7 +3,7 @@
 Hookline triages phishing email for Larkfield University, a made-up school. It checks each email against
 the Larkfield Student Mail Safety Policy v1.1 in `data/policy.md`.
 
-Live app: see the FP3 report.
+Live app: https://hookline-8i2r.onrender.com
 
 ## What the alpha does
 
