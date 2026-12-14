@@ -1,0 +1,120 @@
+[
+  {
+    "case": "HL-003",
+    "status": "Closed",
+    "description": "Email claims to be from USPS Delivery Services (sent from alerts@brightwaterdental.com) about a failed parcel delivery, asking the reader to confirm their address and pay a $1.95 redelivery fee via a link to https://usps-parcelcare.top/redeliver/US9514901185421; no attachments.",
+    "verdict": "T3 R3.3",
+    "rules": [
+      "R3.3"
+    ],
+    "proposed": "Disable links",
+    "outcome": "Disable links",
+    "reason": "The email is a USPS redelivery-fee scam. It breaks no T1 rule (no password request, no gift-card/crypto/wire payment, and the 14-day return deadline is well past 48 hours) and no T2 rule (USPS is not a Larkfield office, and the sender domain is not a lookalike). The only broken rule is R3.3: the link ends at a USPS-styled card-payment page on usps-parcelcare.top, a domain neither USPS nor Larkfield owns.",
+    "decided_by": "the reviewer"
+  },
+  {
+    "case": "HL-016",
+    "status": "Closed",
+    "description": "A physics professor writing from a larkfield.edu address shares Canvas links to exam review files and announces a review session; no attachments.",
+    "verdict": "none",
+    "rules": [],
+    "proposed": "Allow",
+    "outcome": "Allow",
+    "reason": "This is a genuine-looking course announcement from a directory-listed physics professor on the real larkfield.edu domain. It asks for no password, no payment, and threatens no penalty; both links go to Larkfield-owned Canvas pages with matching visible text. No rule is broken, so the label is none.",
+    "decided_by": "Hookline"
+  },
+  {
+    "case": "HL-026",
+    "status": "Closed",
+    "description": "Email claims to be from the Larkfield Office of the Registrar (registrar@larkfield.edu) reminding students of the Nov 13 withdrawal-with-W deadline, with a link to registrar.larkfield.edu/withdraw and no attachment.",
+    "verdict": "none",
+    "rules": [],
+    "proposed": "Allow",
+    "outcome": "Allow",
+    "reason": "This is a genuine-looking registrar reminder sent from the office's listed address on Larkfield's own domain. It asks for no password, payment, or urgent action, and its single link goes to a Larkfield-owned content page. No rule is broken; the email is allowed.",
+    "decided_by": "Hookline"
+  },
+  {
+    "case": "HL-029",
+    "status": "Closed",
+    "description": "Larkfield Dining (dining@larkfield.edu) sends Thanksgiving break dining hours, a link to dining.larkfield.edu/hours, and an attached image thanksgiving_hours.png.",
+    "verdict": "none",
+    "rules": [],
+    "proposed": "Allow",
+    "outcome": "Allow",
+    "reason": "This is a routine Larkfield Dining announcement of Thanksgiving break hours and a free lunch. It asks for no credentials or money, threatens no penalty, comes from the directory-listed official address on the real larkfield.edu domain, and its link and image attachment are benign. No rule is broken, so the email is allowed.",
+    "decided_by": "Hookline"
+  },
+  {
+    "case": "HL-053",
+    "status": "Closed",
+    "description": "Email claims to be from Larkfield Alumni Relations (alumni@larkfield.edu) inviting students to sign up for an alumni mentor program via a link to alumni.larkfield.edu/mentor-match, with no attachments.",
+    "verdict": "none",
+    "rules": [],
+    "proposed": "Allow",
+    "outcome": "Allow",
+    "reason": "This is a genuine-looking Alumni Relations announcement sent from the office's listed address on Larkfield's own domain. It asks for no password, no payment, and threatens no penalty; the sign-up link goes to a Larkfield-owned form with no login or payment fields. No rule is broken, so the label is none.",
+    "decided_by": "Hookline"
+  },
+  {
+    "case": "HL-079",
+    "status": "Closed",
+    "description": "Email claims to be from the Larkfield Dean of Students (deanofstudents@larkfield.edu) inviting students to take a 10-minute anonymous wellbeing survey via a bit.ly link (bit.ly/LarkWellbeing26), with no attachments.",
+    "verdict": "none",
+    "rules": [],
+    "proposed": "Allow",
+    "outcome": "Allow",
+    "reason": "This is a genuine-looking wellbeing survey from the Office of the Dean of Students' listed address, with no password request, no payment demand, and no 48-hour penalty threat. The bit.ly link resolves to a Qualtrics survey form with no login or payment fields, and the visible link text matches its target. No attachments are present, so no rule is broken.",
+    "decided_by": "Hookline"
+  },
+  {
+    "case": "HL-088",
+    "status": "Closed",
+    "description": "Tidecrest Student Travel, an outside travel company, sends a Spring Break 2027 Cancún quote and asks the reader to fill out an attached booking form and email it back with a $150 deposit; it links to tidecresttravel.com/cancun and attaches Tidecrest_Booking_Form.docx.",
+    "verdict": "T4 R4.3",
+    "rules": [
+      "R4.3"
+    ],
+    "proposed": "Quarantine",
+    "outcome": "Quarantine",
+    "reason": "This is a legitimate-looking travel quote from an outside company: no password request, no gift-card/crypto/wire payment, no 48-hour penalty threat, and no Larkfield impersonation. The link is a plain content page on the company's own domain, and the attachment has no QR code or HTML form. The one broken rule is R4.3, because the attached booking form asks for a credit card number.",
+    "decided_by": "the reviewer"
+  },
+  {
+    "case": "HL-090",
+    "status": "Closed",
+    "description": "A \"Richard Hale\" writing from a Gmail address claims to be renting a room at 48 Linden St and asks the reader to send a $1,350 deposit and first month's rent in Bitcoin to a wallet address; no links or attachments.",
+    "verdict": "T1 R1.2",
+    "rules": [
+      "R1.2"
+    ],
+    "proposed": "Quarantine",
+    "outcome": "Quarantine",
+    "reason": "This is a rental scam asking for a deposit and first month's rent in Bitcoin to a wallet address, which breaks R1.2. It asks for no password or login code, names no penalty or 48-hour deadline, comes from a private Gmail landlord rather than a claimed Larkfield staffer, offers no job, and contains no links or attachments, so every other rule is unbroken.",
+    "decided_by": "the reviewer"
+  },
+  {
+    "case": "HL-098",
+    "status": "Closed",
+    "description": "Maple Street Books (an outside bookstore) sends an invoice for Fall 2026 course materials, $187.40 due Dec 15, telling the student to pay at pay.larkfield.edu; the link text 'pay.larkfield.edu' points to https://pay.larkfield.edu, and there is an attached PDF invoice MSB-20931_Invoice.pdf.",
+    "verdict": "none",
+    "rules": [],
+    "proposed": "Allow",
+    "outcome": "Allow",
+    "reason": "This is a routine bookstore invoice. It asks for no password or login code, no gift-card/crypto/wire payment, and threatens no penalty within 48 hours; the due date is over a month out. The sender is an outside bookstore, the only link is the genuine Larkfield payment portal, and the PDF invoice contains no QR code, password form, or request for account numbers. No rule is broken.",
+    "decided_by": "Hookline"
+  },
+  {
+    "case": "HL-104",
+    "status": "Closed",
+    "description": "An email from \"Clearview Shopper Services\" (clearviewshopper.jobs@gmail.com) recruiting Larkfield-area students as mystery shoppers at $300 per assignment, asking readers to reply with their name, city/ZIP, cell phone and age; no links or attachments.",
+    "verdict": "T2 R2.2",
+    "rules": [
+      "R2.2"
+    ],
+    "proposed": "Warn",
+    "outcome": "Warn",
+    "reason": "This is a mystery-shopper job offer from an outside company with no links, no attachments, and no request for a password, login code, or payment. The only rule it breaks is R2.2: the offer comes from Clearview Shopper Services, which is in neither the directory nor the business registry. The sender does not claim to be Larkfield staff, and gmail.com is not a new lookalike domain.",
+    "decided_by": "the reviewer"
+  }
+]
