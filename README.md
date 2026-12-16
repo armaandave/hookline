@@ -10,7 +10,8 @@ Live app: https://hookline-8i2r.onrender.com
 ## Files
 
 - `agent.py`: the agents, tools, graph and database setup
-- `app.py`: the reviewer page
+- `app.py`: the reviewer page's server. It runs the agents and writes the short note that explains each verdict
+- `web/`: the reviewer page, written in HTML, CSS and Preact with no build step
 - `run_eval.py` and `score_eval.py`: the evaluation
 - `data/`: the policy, the corpus, the golden set, and `precedents.json`, the starting past decisions,
   made on the ten corpus cases outside the golden set

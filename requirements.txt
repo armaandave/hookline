@@ -4,5 +4,6 @@ langgraph-checkpoint-postgres>=3.2
 langchain-deepseek>=1.1
 langchain-google-genai>=4.4
 psycopg[binary,pool]>=3.2
-gradio>=6.27
+fastapi>=0.143
+uvicorn>=0.54
 python-dotenv>=1.2
